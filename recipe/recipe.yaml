@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.4.4"
+  version: "0.4.5"
 
 package:
   name: fps-file-id
@@ -9,7 +9,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/f/fps-file-id/fps_file_id-${{ version }}.tar.gz
-    sha256: 534faacd3b971e88e9f6aec6969207cd10f7b864db898b5d7b26915e800b804a
+    sha256: a118e7aef55f0aaa2b78db4a5f58007c798b34eed2e465a3004c8bbdd0845193
 
 build:
   noarch: python
